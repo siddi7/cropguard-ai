@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import rasterio
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple, Union
+from typing import Any, Dict, List, Optional, Tuple, Union
 import argparse
 import json
 

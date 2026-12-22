@@ -1,5 +1,7 @@
 import os
 from pathlib import Path
+
+import torch
 from typing import Dict, Any, List, Optional
 from pydantic import BaseSettings, Field, validator
 from dotenv import load_dotenv
